@@ -1,0 +1,657 @@
+/* Root Variables */
+:root {
+    --primary-color: #2c3e50;
+    --secondary-color: #3498db;
+    --accent-color: #e74c3c;
+    --light-bg: #ecf0f1;
+    --dark-text: #2c3e50;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--dark-text);
+    line-height: 1.6;
+}
+
+/* Header Styles */
+.top-header {
+    background: var(--primary-color);
+    color: white;
+    padding: 10px 0;
+    font-size: 14px;
+}
+
+.main-header {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.logo i {
+    color: var(--secondary-color);
+}
+
+.navbar-nav .nav-link {
+    color: var(--dark-text);
+    font-weight: 500;
+    padding: 8px 15px;
+    transition: color 0.3s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--secondary-color);
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: white;
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    animation: fadeInUp 1s;
+}
+
+.hero-section p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    animation: fadeInUp 1.2s;
+}
+
+.btn-custom {
+    background: var(--accent-color);
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: transform 0.3s, box-shadow 0.3s;
+    animation: fadeInUp 1.4s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-custom:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    color: white;
+}
+
+/* Features Section */
+.features-section {
+    padding: 80px 0;
+    background: white;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.feature-card {
+    text-align: center;
+    padding: 30px;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%;
+    background: white;
+    border: 1px solid #e0e0e0;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.feature-icon {
+    font-size: 50px;
+    color: var(--secondary-color);
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: var(--primary-color);
+}
+
+/* Stats Section */
+.stats-section {
+    background: var(--light-bg);
+    padding: 60px 0;
+}
+
+.stat-box {
+    text-align: center;
+    padding: 20px;
+}
+
+.stat-number {
+    font-size: 48px;
+    font-weight: bold;
+    color: var(--secondary-color);
+}
+
+.stat-label {
+    font-size: 18px;
+    color: var(--dark-text);
+}
+
+/* Footer */
+footer {
+    background: var(--primary-color);
+    color: white;
+    padding: 40px 0 20px;
+}
+
+.footer-section h5 {
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    color: #bdc3c7;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    margin-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.social-icons a {
+    color: white;
+    font-size: 20px;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: var(--secondary-color);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Page Header */
+.page-header {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.page-header h1 {
+    font-size: 42px;
+    font-weight: bold;
+}
+
+/* Equipment Cards */
+.equipment-card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    margin-bottom: 30px;
+}
+
+.equipment-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.equipment-card img {
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.badge-status {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 5px 10px;
+}
+
+/* Form Styles */
+.form-control:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25);
+}
+
+/* Modal Styles */
+.modal-header {
+    background: var(--secondary-color);
+    color: white;
+}
+
+/* Page Content */
+.page-content {
+    min-height: 400px;
+    padding: 40px 0;
+}
+
+/* Inventory Table */
+.inventory-table {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.inventory-table table {
+    margin-bottom: 0;
+}
+
+/* Contact Info Box */
+.contact-info-box {
+    background: var(--light-bg);
+    padding: 25px 20px;
+    border-radius: 10px;
+    height: auto;
+    transition: all 0.3s ease;
+}
+
+.contact-info-box:hover {
+    background: #e0e7ea;
+    transform: translateY(-2px);
+}
+
+.contact-info-box i {
+    font-size: 28px;
+    color: var(--secondary-color);
+    margin-bottom: 12px;
+}
+
+.contact-info-box h5 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: var(--primary-color);
+}
+
+.contact-info-box p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 32px;
+    }
+    
+    .hero-section p {
+        font-size: 16px;
+    }
+
+    .stat-number {
+        font-size: 36px;
+    }
+
+    .page-header h1 {
+        font-size: 32px;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .feature-card {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .top-header {
+        font-size: 12px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .navbar-nav .nav-link {
+        padding: 5px 10px;
+    }
+
+    .hero-section {
+        padding: 60px 0;
+    }
+
+    .hero-section h1 {
+        font-size: 28px;
+    }
+
+    .features-section {
+        padding: 40px 0;
+    }
+
+    .stats-section {
+        padding: 40px 0;
+    }
+}
+
+/* Card hover effects */
+.card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Button loading state */
+.btn-custom:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* Table responsive */
+@media (max-width: 768px) {
+    .inventory-table {
+        overflow-x: auto;
+    }
+    
+    .table {
+        font-size: 14px;
+    }
+}
+
+/* ========== DASHBOARD STYLES ========== */
+
+/* Dashboard Cards */
+.dashboard-card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Weather Widget */
+.weather-display {
+    padding: 10px 0;
+}
+
+.weather-main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.weather-main img {
+    width: 80px;
+    height: 80px;
+}
+
+.weather-temp h2 {
+    font-size: 36px;
+    font-weight: bold;
+    margin: 0;
+    color: var(--secondary-color);
+}
+
+.weather-temp p {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.weather-details {
+    margin-top: 10px;
+}
+
+.weather-detail-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 0;
+    font-size: 14px;
+}
+
+.weather-detail-item i {
+    color: var(--secondary-color);
+    width: 20px;
+}
+
+/* Favorites List */
+.favorites-list, .bookings-list {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+.favorite-item, .booking-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.favorite-item:last-child, .booking-item:last-child {
+    border-bottom: none;
+}
+
+.favorite-item i {
+    margin-right: 8px;
+}
+
+.booking-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.booking-info strong {
+    font-size: 14px;
+}
+
+.booking-info small {
+    font-size: 12px;
+    color: #666;
+}
+
+/* Quick Actions */
+.quick-action-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: var(--light-bg);
+    border-radius: 10px;
+    text-decoration: none;
+    color: var(--dark-text);
+    transition: all 0.3s;
+    height: 100%;
+}
+
+.quick-action-btn:hover {
+    background: var(--secondary-color);
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.quick-action-btn i {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.quick-action-btn span {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Statistics */
+.stat-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.stat-item:last-child {
+    border-bottom: none;
+}
+
+/* Dark Mode Styles */
+body.dark-mode {
+    background: #1a1a1a;
+    color: #e0e0e0;
+}
+
+body.dark-mode .main-header {
+    background: #2c2c2c;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+body.dark-mode .navbar-nav .nav-link {
+    color: #e0e0e0;
+}
+
+body.dark-mode .navbar-nav .nav-link:hover,
+body.dark-mode .navbar-nav .nav-link.active {
+    color: var(--secondary-color);
+}
+
+body.dark-mode .card, 
+body.dark-mode .dashboard-card {
+    background: #2c2c2c;
+    color: #e0e0e0;
+}
+
+body.dark-mode .contact-info-box,
+body.dark-mode .quick-action-btn {
+    background: #2c2c2c;
+    color: #e0e0e0;
+}
+
+body.dark-mode .quick-action-btn:hover {
+    background: var(--secondary-color);
+    color: white;
+}
+
+body.dark-mode footer {
+    background: #1a1a1a;
+}
+
+body.dark-mode .feature-card {
+    background: #2c2c2c;
+    border-color: #444;
+}
+
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+    background: #2c2c2c;
+    color: #e0e0e0;
+    border-color: #444;
+}
+
+body.dark-mode .form-control:focus,
+body.dark-mode .form-select:focus {
+    background: #2c2c2c;
+    color: #e0e0e0;
+}
+
+body.dark-mode .table {
+    color: #e0e0e0;
+}
+
+body.dark-mode .inventory-table {
+    background: #2c2c2c;
+}
+
+/* Add to Equipment Cards - Favorite Button */
+.favorite-btn {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: white;
+    border: none;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s;
+    z-index: 10;
+}
+
+.favorite-btn:hover {
+    transform: scale(1.1);
+}
+
+.favorite-btn i {
+    color: #ddd;
+    font-size: 18px;
+}
+
+.favorite-btn.active i {
+    color: #ffc107;
+}
